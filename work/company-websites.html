@@ -679,9 +679,6 @@ button{font-family:inherit;}
 /* ==================== RESPONSIVE ==================== */
 @media (max-width:1080px){
   .hero-grid{grid-template-columns:1fr;gap:64px;}
-  .hero-copy{text-align:center;}
-  .hero-sub{margin-inline:auto;}
-  .hero-cta,.hero-proof{justify-content:center;}
   .mockup{margin-inline:auto;}
   .mkf-1{inset-inline-start:0;}
   .mkf-2{inset-inline-end:0;}
@@ -876,7 +873,7 @@ button{font-family:inherit;}
 .breadcrumb .bc-cur{color:var(--sky-200);}
 
 /* ==== NEW: PAGE HERO (compact inner-page hero) ==== */
-.page-hero{position:relative;overflow:hidden;min-height:42vh;display:flex;align-items:flex-start;
+.page-hero{position:relative;overflow:hidden;min-height:42vh;
   padding:150px 0 76px;background:var(--ink);}
 .page-hero-in{position:relative;max-width:840px;}
 .page-hero .breadcrumb{margin-bottom:22px;opacity:0;animation:heroIn .8s var(--ease) .02s forwards;}
@@ -1140,11 +1137,13 @@ button{font-family:inherit;}
   <div class="blob hb1"></div><div class="blob hb2"></div><div class="blob hb3"></div>
   <div class="mesh"></div>
   <div class="circuit-pulses" aria-hidden="true"><i class="cp cp1"></i><i class="cp cp2"></i><i class="cp cp3"></i><i class="cp cp4"></i><i class="cp cp5"></i><i class="cp cp6"></i><i class="cp cp7"></i></div>
-  <div class="container page-hero-in">
-    <nav class="breadcrumb mono" aria-label="مسار التنقّل"><a href="../index.html">الرئيسية</a><span class="bc-sep" aria-hidden="true">‹</span><a href="../work.html">أعمالنا</a><span class="bc-sep" aria-hidden="true">‹</span><span class="bc-cur" aria-current="page">مواقع الشركات</span></nav>
-    <h1>مواقع الشركات</h1>
-    <p class="page-hero-sub">حضور رقمي يعكس احترافية شركتك.</p>
-    <div class="page-hero-cta"><a href="../contact.html" class="btn btn-primary btn-lg">ابدأ مشروعًا مشابهًا <span class="arw">←</span></a></div>
+  <div class="container">
+    <div class="page-hero-in">
+      <nav class="breadcrumb mono" aria-label="مسار التنقّل"><a href="../index.html">الرئيسية</a><span class="bc-sep" aria-hidden="true">‹</span><a href="../work.html">أعمالنا</a><span class="bc-sep" aria-hidden="true">‹</span><span class="bc-cur" aria-current="page">مواقع الشركات</span></nav>
+      <h1>مواقع الشركات</h1>
+      <p class="page-hero-sub">حضور رقمي يعكس احترافية شركتك.</p>
+      <div class="page-hero-cta"><a href="../contact.html" class="btn btn-primary btn-lg">ابدأ مشروعًا مشابهًا <span class="arw">←</span></a></div>
+    </div>
   </div>
 </section>
 

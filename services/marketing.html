@@ -679,9 +679,6 @@ button{font-family:inherit;}
 /* ==================== RESPONSIVE ==================== */
 @media (max-width:1080px){
   .hero-grid{grid-template-columns:1fr;gap:64px;}
-  .hero-copy{text-align:center;}
-  .hero-sub{margin-inline:auto;}
-  .hero-cta,.hero-proof{justify-content:center;}
   .mockup{margin-inline:auto;}
   .mkf-1{inset-inline-start:0;}
   .mkf-2{inset-inline-end:0;}
@@ -876,7 +873,7 @@ button{font-family:inherit;}
 .breadcrumb .bc-cur{color:var(--sky-200);}
 
 /* ==== NEW: PAGE HERO (compact inner-page hero) ==== */
-.page-hero{position:relative;overflow:hidden;min-height:42vh;display:flex;align-items:flex-start;
+.page-hero{position:relative;overflow:hidden;min-height:42vh;
   padding:150px 0 76px;background:var(--ink);}
 .page-hero-in{position:relative;max-width:840px;}
 .page-hero .breadcrumb{margin-bottom:22px;opacity:0;animation:heroIn .8s var(--ease) .02s forwards;}
@@ -1551,14 +1548,15 @@ button{font-family:inherit;}
   <div class="blob hb1"></div><div class="blob hb2"></div><div class="blob hb3"></div>
   <div class="mesh"></div>
   <div class="circuit-pulses" aria-hidden="true"><i class="cp cp1"></i><i class="cp cp2"></i><i class="cp cp3"></i><i class="cp cp4"></i><i class="cp cp5"></i><i class="cp cp6"></i><i class="cp cp7"></i></div>
-  <div class="container page-hero-in">
-    <div class="page-hero-copy">
-      <nav class="breadcrumb mono" aria-label="مسار التنقّل"><a href="../index.html">الرئيسية</a><span class="bc-sep" aria-hidden="true">‹</span><a href="../services.html">خدماتنا</a><span class="bc-sep" aria-hidden="true">‹</span><span class="bc-cur" aria-current="page">خدمات التسويق الإلكتروني</span></nav>
-      <h1>خدمات التسويق الإلكتروني</h1>
-      <p class="page-hero-sub">نصل بعلامتك لجمهورها الحقيقي.</p>
-      <div class="page-hero-cta"><a href="../contact.html" class="btn btn-primary btn-lg">اطلب خطتك التسويقية <span class="arw">←</span></a></div>
-    </div>
-    <div class="page-hero-visual" aria-hidden="true"><div class="hv hv-marketing">
+  <div class="container">
+    <div class="page-hero-in">
+      <div class="page-hero-copy">
+        <nav class="breadcrumb mono" aria-label="مسار التنقّل"><a href="../index.html">الرئيسية</a><span class="bc-sep" aria-hidden="true">‹</span><a href="../services.html">خدماتنا</a><span class="bc-sep" aria-hidden="true">‹</span><span class="bc-cur" aria-current="page">خدمات التسويق الإلكتروني</span></nav>
+        <h1>خدمات التسويق الإلكتروني</h1>
+        <p class="page-hero-sub">نصل بعلامتك لجمهورها الحقيقي.</p>
+        <div class="page-hero-cta"><a href="../contact.html" class="btn btn-primary btn-lg">اطلب خطتك التسويقية <span class="arw">←</span></a></div>
+      </div>
+      <div class="page-hero-visual" aria-hidden="true"><div class="hv hv-marketing">
       <div class="hv-glow"></div>
       <div class="hv-frame hvm-frame"><div class="hvm-chip">
           <div class="hvm-chead"><span>متابعون</span>
@@ -1577,6 +1575,7 @@ button{font-family:inherit;}
           <div class="hvm-bar"><i style="--w:38%"></i></div>
         </div></div>
     </div></div>
+    </div>
   </div>
 </section>
 <!-- ==================== MARKETING STATS ==================== -->
